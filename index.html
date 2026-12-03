@@ -3,62 +3,80 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#161612">
-  <meta name="description" content="Сперма картель: 7 человек, один вайп. 21:00 — собираемся. Около 21:30 — ждём обновление. GMT+4. Сон отменён.">
-  <meta property="og:title" content="СК / Сперма картель — вайп близко.">
-  <meta property="og:description" content="СК / Сперма картель. 7 человек. Сбор 21:00 · Обновление ≈21:30 · GMT+4. Снова голые. Снова злые. Снова до утра.">
-  <title>СК / Сперма картель — RUST ВАЙП</title>
+  <meta name="theme-color" content="#171a13">
+  <meta name="description" content="СК снова на связи. 3 декабря в 22:00 — сбор. 4 декабря около 18:00 — буткемп у Лёвы. Ижевск, UTC+4. Сон в стоимость не входит.">
+  <meta property="og:title" content="ЛЁВА, ОТКРЫВАЙ. / Буткемп СК">
+  <meta property="og:description" content="Сегодня в 22:00 собираемся. Завтра ≈18:00 — десант к Лёве. Санаторий СК: заезжаешь человеком, выезжаешь с киркой.">
+  <title>ЛЁВА, ОТКРЫВАЙ. / Буткемп СК</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="site.css">
-  <script src="site-config.js" defer></script>
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=bootcamp-dec26">
+  <script src="site-config.js?v=bootcamp-dec26" defer></script>
+  <script src="site.js?v=bootcamp-dec26" defer></script>
 </head>
 <body>
   <video id="meme-video" class="meme-video" autoplay muted playsinline preload="metadata" aria-hidden="true"></video>
   <div class="wash" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
   <div class="hazard" aria-hidden="true"></div>
-  <header>
-    <a class="brand" href="#" aria-label="В начало"><span class="brand-mark">СК</span> СПЕРМА КАРТЕЛЬ<span class="brand-slash">/</span><span class="brand-game">RUST</span></a>
-    <div class="top-status"><span class="live-dot"></span><span id="phase">ОЖИДАНИЕ ВАЙПА</span></div>
-    <span class="edition" id="edition">01.10.2026 / GMT+4</span>
+  <header class="site-header">
+    <a class="brand" href="#main"><span class="brand-mark">СК</span><span>СПЕРМА КАРТЕЛЬ<small>ЗИМНИЙ ЗАЕЗД / 2026</small></span></a>
+    <span class="header-message">ХОРОШИЕ ЛЮДИ. ПЛОХОЙ РЕЖИМ.</span>
+    <span class="clock-label">ИЖЕВСК <b id="now">--:--:--</b><small>UTC+4 · ВРЕМЯ МЕСТНОЕ</small></span>
   </header>
-  <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-top"><span class="eyebrow">ОПЕРАЦИЯ «ОПЯТЬ БЕЗ ШТАНОВ»</span><span class="serial">КЛАН [СК] / СОСТАВ 07</span></div>
-      <div class="headline-wrap">
-        <h1 id="hero-title">ВАЙП<br><span>БЛИЗКО<span class="full-stop">.</span></span></h1>
-        <div class="stamp" aria-hidden="true">СОН<br>ОТМЕНЁН<span>И ЗАВТРА ТОЖЕ</span></div>
-      </div>
-      <p class="tagline">Снова голые. Снова злые. <span>Снова до утра.</span></p>
-      <div class="clan-strip" aria-label="Клан Сперма картель, семь человек">
-        <span class="clan-tag">[СК]</span>
-        <div class="clan-motto"><b>СЕМЬ ЧЕЛОВЕК. ОДИН КАРТЕЛЬ.</b><span>Репутация — мутная. Намерения — тоже.</span></div>
-        <span class="squad-marks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-      </div>
-      <div class="countdown-panel">
-        <div class="countdown-label"><span id="countdown-label">ДО СБОРА КАРТЕЛЯ</span><span class="clock">СЕЙЧАС <b id="now">--:--:--</b> / GMT+4</span></div>
-        <div class="countdown" role="timer" aria-label="Время до сбора" id="timer">
-          <div class="number"><span id="hours">00</span><small>ЧАСОВ</small></div><span class="colon">:</span>
-          <div class="number"><span id="minutes">00</span><small>МИНУТ</small></div><span class="colon">:</span>
-          <div class="number seconds"><span id="seconds">00</span><small>СЕКУНД</small></div>
+  <main id="main">
+    <div class="main-grid">
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow"><span class="marker"></span>СК СНОВА В ДЕЛЕ. СОСЕДИ СОБОЛЕЗНУЮТ.</p>
+        <div class="headline-wrap">
+          <h1 id="hero-title">ЛЁВА,<br><span>ОТКРЫВАЙ<span class="full-stop">.</span></span></h1>
+          <span class="stamp" aria-hidden="true">СОН<br>ОТМЕНЁН<small>ПОВТОРНО</small></span>
         </div>
-        <p class="timer-note" id="timer-note">Последние часы нормальной жизни. Пользуйся.</p>
+        <p class="tagline">Снова голые. Снова злые. <span>Теперь ещё и у Лёвы.</span></p>
+        <div class="clan-strip"><button id="clan-tag" class="clan-tag" type="button" aria-label="Узнать ещё одну расшифровку СК">[СК]</button><div><strong id="clan-expansion" aria-live="polite">СЕМЬ ЧЕЛОВЕК. ОДИН КАРТЕЛЬ.</strong><p>Репутация — мутная. Намерения — тоже.</p></div><span class="squad-marks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+        <section class="countdown-panel" aria-labelledby="countdown-label">
+          <div class="countdown-label"><h2 id="countdown-label">ДО ВЕЧЕРНЕГО СБОРА</h2><span id="phase" class="phase">ГОТОВИМ ГОЛОСОВЫЕ СВЯЗКИ</span></div>
+          <div class="countdown" role="timer" aria-label="Время до вечернего сбора" id="timer">
+            <div class="number"><span id="hours">00</span><small>ЧАСОВ</small></div><span class="colon">:</span>
+            <div class="number"><span id="minutes">00</span><small>МИНУТ</small></div><span class="colon">:</span>
+            <div class="number seconds"><span id="seconds">00</span><small>СЕКУНД</small></div>
+          </div>
+          <p id="timer-note" class="timer-note">Последние часы нормальной жизни. Пользуйся.</p>
+        </section>
+        <div class="schedule">
+          <article id="gathering-card"><span class="step" id="gathering-date">3 ДЕКАБРЯ / ОНЛАЙН</span><strong id="gathering-time">22:00</strong><h3>СБОР КАРТЕЛЯ</h3><p>Заходим в голос. Находим того,<br>кто «щас, пять минут».</p><span class="card-status" id="gathering-status">ЯВКА КРАЙНЕ ЖЕЛАТЕЛЬНА</span></article>
+          <article id="bootcamp-card"><span class="step" id="bootcamp-date">4 ДЕКАБРЯ / У ЛЁВЫ</span><strong id="bootcamp-time">≈18:00</strong><h3>ДЕСАНТ НА БУТКЕМП</h3><p>Переезжаем из дискорда в хату.<br>Облачно. Местами фулл стак.</p><span class="card-status" id="bootcamp-status">ЗАЕЗД ОРИЕНТИРОВОЧНЫЙ</span></article>
+        </div>
+        <div class="actions"><a class="steam-button" href="steam://open/downloads">ОТКРЫТЬ STEAM</a><button id="copy-link" type="button">СОЗВАТЬ КАРТЕЛЬ</button></div>
+        <p class="fine-print">Всё время — по Ижевску (UTC+4). Заезд к Лёве — примерно в 18:00.<br>Этот сайт считает время. Твою базу всё равно снесут.</p>
+      </section>
+      <aside class="camp-sidebar" aria-label="Путёвка на буткемп">
+        <section class="camp-pass" aria-labelledby="pass-title">
+          <div class="pass-top"><span>ПУТЁВКА БЕЗ ОБРАТНОГО БИЛЕТА</span><span class="pass-symbol" aria-hidden="true">✳</span></div>
+          <p class="pass-kicker">ДОБРО ПОЖАЛОВАТЬ В САНАТОРИЙ</p>
+          <h2 id="pass-title">ЛЁВИН<br>БУТКЕМП<span>СТРОГОГО РЕЖИМА</span></h2>
+          <p class="pass-description">Заезжаешь человеком.<br>Выезжаешь с киркой.</p>
+          <dl class="pass-fields"><div><dt>ЗАСЕЛЕНИЕ</dt><dd id="pass-arrival">04.12 / ≈18:00</dd></div><div><dt>ЛОКАЦИЯ</dt><dd>У ЛЁВЫ. ТЫ ЗНАЕШЬ.</dd></div><div><dt>ТИХИЙ ЧАС</dt><dd><s>ПРЕДУСМОТРЕН</s> НЕ В ЭТОЙ ЖИЗНИ</dd></div><div><dt>ПРОЖИВАНИЕ</dt><dd>ГДЕ УПАЛ — ТАМ И СПАВН</dd></div></dl>
+          <div class="tear-line" aria-hidden="true"></div>
+          <div class="pass-bottom"><span class="pass-seal">ОДОБРЕНО<br><b>КАРТЕЛЕМ</b></span><div><p>ПРОПУСК НА ОДНО ТЕЛО.<br>СОВЕСТЬ МОЖНО НЕ БРАТЬ.</p><button id="download-pass" type="button">ЗАБРАТЬ ПУТЁВКУ</button></div></div>
+        </section>
+        <section class="alibi-card" aria-labelledby="alibi-title"><p class="eyebrow">СВЯЗЬ С ВНЕШНИМ МИРОМ</p><h2 id="alibi-title">ЛЕГЕНДА ДЛЯ<br>ГРАЖДАНСКИХ</h2><blockquote id="alibi-text" aria-live="polite">Я у Лёвы. У нас выездное совещание по вопросам отсутствия сна.</blockquote><div class="alibi-actions"><button id="new-alibi" type="button">ЕЩЁ ОТМАЗКА</button><button id="copy-alibi" type="button">СКОПИРОВАТЬ</button></div></section>
+      </aside>
+    </div>
+    <div class="ticker" aria-hidden="true"><div>САНАТОРИЙ СК / РЕЖИМ ПИТАНИЯ: КОГДА ВСПОМНИЛ / СОН В СТОИМОСТЬ НЕ ВХОДИТ / ЛЁВА, МЫ НЕНАДОЛГО / САНАТОРИЙ СК / РЕЖИМ ПИТАНИЯ: КОГДА ВСПОМНИЛ / СОН В СТОИМОСТЬ НЕ ВХОДИТ / ЛЁВА, МЫ НЕНАДОЛГО / </div></div>
+    <section class="readiness" aria-labelledby="readiness-title">
+      <div class="readiness-intro"><p class="eyebrow">ЛИЧНЫЙ ДОПУСК К ЗАЕЗДУ</p><h2 id="readiness-title">ТЫ ВООБЩЕ<br><span>ГОТОВ?</span></h2><p>Никто не готов.<br>Но галочки успокаивают.</p><div class="readiness-score"><span id="ready-count">0</span><small>/ 5<br>ПУНКТОВ</small></div><p id="readiness-verdict" aria-live="polite">Готов только морально. И то нет.</p></div>
+      <div class="checklist" id="checklist">
+        <label><input type="checkbox" data-ready="steam"><span class="check-box" aria-hidden="true"></span><span><b>STEAM В ПОРЯДКЕ</b><small>Обновления скачаны. Сказка про «у меня качает» не прокатит.</small></span></label>
+        <label><input type="checkbox" data-ready="headphones"><span class="check-box" aria-hidden="true"></span><span><b>НАУШНИКИ И МИКРОФОН НАЙДЕНЫ</b><small>Соседи не должны слышать весь картель. Лёва — должен.</small></span></label>
+        <label><input type="checkbox" data-ready="kit"><span class="check-box" aria-hidden="true"></span><span><b>ЗАРЯДКА, МЫШЬ, ОСТАТКИ ДОСТОИНСТВА</b><small>Последний пункт необязательный. Остальное перепроверь.</small></span></label>
+        <label><input type="checkbox" data-ready="alibi"><span class="check-box" aria-hidden="true"></span><span><b>ГРАЖДАНСКИМ ВЫДАНА ЛЕГЕНДА</b><small>«Буду у Лёвы» — это ещё не объяснение. Хотя уже диагноз.</small></span></label>
+        <label><input type="checkbox" data-ready="arrival"><span class="check-box" aria-hidden="true"></span><span><b>ЛЁВА В КУРСЕ ДЕСАНТА</b><small>Главное, чтобы буткемп не оказался сюрпризом и для него.</small></span></label>
       </div>
-      <div class="schedule">
-        <article id="gathering-card"><span class="step">01 / ПЕРЕКЛИЧКА</span><strong id="gathering-time">21:00</strong><p>Семеро в сборе. Проверяем микрофон.<br>Находим того, кто «щас, пять минут».</p><span class="card-status" id="gathering-status">ЖДЁМ ОПОЗДУНОВ</span></article>
-        <article id="update-card"><span class="step">02 / НОВАЯ ЖИЗНЬ</span><strong id="update-time">≈21:30</strong><p>Ожидаем обновление. Качаем.<br>СК на старте. Первые камни — в лицо судьбе.</p><span class="card-status" id="update-status">ПО РАСПИСАНИЮ, НЕ ПО ФАКТУ</span></article>
-      </div>
-      <div class="actions"><a class="steam-button" href="steam://open/downloads">ОТКРЫТЬ ЗАГРУЗКИ STEAM <span>↗</span></a><button id="copy-link" type="button">КИНУТЬ КЕНТАМ <span>⧉</span></button></div>
-      <p class="fine-print">21:30 — ориентир, а не обещание. Появление обновления проверяй в Steam.<br>Этот сайт считает время. Твою базу всё равно снесут.</p>
     </section>
-    <aside class="side-note" aria-hidden="true"><span>НЕ ОТКЛАДЫВАЙ НА ЗАВТРА</span><b>ТЕБЯ УЖЕ РЕЙДЯТ</b></aside>
+    <div class="closing-line"><p>СОН — ДЛЯ ТЕХ,<br>У КОГО <span>НЕТ ЛЁВЫ.</span></p><span>СК / ЗИМНИЙ ЗАЕЗД<br>СНОВА ДО УТРА.</span></div>
   </main>
-  <footer>
-    <div class="footer-left"><span class="tiny-square"></span><span>[СК] СПЕРМА КАРТЕЛЬ / 7 ЧЕЛОВЕК / 0 СТЫДА.</span></div>
-    <div class="media-controls"><a id="meme-source" href="https://mem-tube.ru/page/6" target="_blank" rel="noopener noreferrer">МЕМ-ТРУБА</a><button id="next-meme" type="button" title="Следующий случайный мем">ДРУГОЙ МЕМ ↻</button><button id="pause-video" type="button" aria-pressed="false">ПАУЗА ФОНА</button><button id="music-button" type="button" aria-pressed="false">ФОНК: ВЫКЛ</button></div>
-  </footer>
+  <footer><div class="footer-left">[СК] СПЕРМА КАРТЕЛЬ / 7 ЧЕЛОВЕК / 0 СТЫДА.</div><div class="media-controls"><a id="meme-source" href="https://mem-tube.ru/page/6" target="_blank" rel="noopener noreferrer">МЕМ-ТРУБА</a><button id="next-meme" type="button">ДРУГОЙ МЕМ</button><button id="pause-video" type="button" aria-pressed="false">ПАУЗА ФОНА</button><button id="music-button" type="button" aria-pressed="false">ФОНК: ВЫКЛ</button></div></footer>
   <audio id="music" src="assets/audio/phonk-killer.mp3" preload="none" loop></audio>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <noscript><div class="noscript">Сбор 1 октября 2026 в 21:00, обновление ожидаем около 21:30 (GMT+4). Для живого таймера включи JavaScript.</div></noscript>
+  <noscript><div class="noscript">Сбор — 3 декабря 2026 в 22:00. Буткемп у Лёвы — 4 декабря около 18:00. Всё по Ижевску (UTC+4). Для таймеров и приколов включи JavaScript.</div></noscript>
 </body>
 </html>
